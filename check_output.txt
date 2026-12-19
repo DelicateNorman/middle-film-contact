@@ -1,0 +1,15 @@
+all 12 flux entries agree
+rejected reversed jumps and two corrupted rows
+normalized Schur [0.014596326730418318 +/- 3.25e-19]
+1 2 center real [0.01486048701673 +/- 4.09e-15] disk radius 1e-9
+2 2 center real [0.04326505049949 +/- 8.49e-16] disk radius 1e-9
+3 2 center real [0.03662300257139 +/- 2.69e-15] disk radius 1e-9
+4 1 center real [0.001156638854065 +/- 2.77e-16] disk radius 1e-9
+5 1 center real [0.006151079108481 +/- 4.79e-16] disk radius 1e-9
+6 1 center real [0.01100672985047 +/- 3.31e-15] disk radius 1e-9
+7 1 center real [0.01221061049255 +/- 1.70e-15] disk radius 1e-9
+8 1 center real [0.009876989475398 +/- 2.62e-16] disk radius 1e-9
+9 1 center real [0.005334970933971 +/- 3.99e-16] disk radius 1e-9
+10 1 center real [0.0003005503050915 +/- 2.70e-17] disk radius 1e-9
+11 0 center real [-0.003753006481948 +/- 3.65e-16] disk radius 1e-9
+all 537 root disks and initial projection passed
